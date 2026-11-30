@@ -458,12 +458,24 @@
   "price": "Gratuit (Tremplin du rire, Village du rire) · galas payants",
   "free": false,
   "tbc": false,
-  "description": "Deuxième édition du festival d'humour porté par le gouvernement béninois et JokeNation (Montreux Comedy). Côté gratuit : les Rencontres de l'humour africain les 2 et 3 décembre à l'Institut français (sur inscription), le Tremplin du rire le jeudi 3 décembre à 17 h 30 à l'Espace Mayton d'Abomey-Calavi, puis le Village du rire les 4 et 5 décembre sur le parvis du Palais des Congrès. Les galas payants se jouent dans la salle rouge du Palais des Congrès : Gala Sacrées Amazones le vendredi 4 décembre, puis « Gala pour deux » le samedi 5 décembre avec Oualas, Moussa Petit Sergent, Gros & Métis et Sam du Barça. Clôture le dimanche 6 décembre au Dôme Sofitel.",
+  "description": "Deuxième édition du festival d'humour porté par le gouvernement béninois et JokeNation (Montreux Comedy), avec Kromozome, Elifaz et Gros & Métis parmi les têtes d'affiche. Côté gratuit : les Rencontres de l'humour africain les 2 et 3 décembre à 13 h à la Paillote de l'Institut français (sur inscription), le Tremplin du rire le jeudi 3 décembre à 17 h 30 à l'Espace Mayton d'Abomey-Calavi, puis le Village du rire les 4 et 5 décembre sur le parvis du Palais des Congrès. Les galas payants se jouent à 18 h 30 dans la salle rouge du Palais des Congrès : Gala Sacrées Amazones le vendredi 4 décembre (Laëtitia Mampaka, Charlotte Ntamack, Olivia Dago…), puis « Gala pour deux » le samedi 5 décembre avec Oualas, Moussa Petit Sergent, Gros & Métis et Sam du Barça. Clôture le dimanche 6 décembre à 16 h 30 au Dôme Sofitel Cotonou Marina.",
   "link": "https://cotonoucomedy.com/",
   "sources": [
    {
     "label": "Benin Web TV, 11 nov. 2026 – programme",
     "url": "https://beninwebtv.bj/cotonou-comedy-festival-2026-spectacles-gratuits-galas/"
+   },
+   {
+    "label": "Site officiel du festival – programme",
+    "url": "https://cotonoucomedy.com/"
+   },
+   {
+    "label": "Matin Libre, 17 nov. 2026",
+    "url": "https://matinlibre.com/2026/11/17/cotonou-comedy-festival-2026/"
+   },
+   {
+    "label": "Benin Web TV, 26 nov. 2026 – humoristes du Tremplin",
+    "url": "https://beninwebtv.bj/cotonou-comedy-festival-2026-deux-talents-de-vitrine-benin-humour-parmi-les-artistes-retenus/"
    },
    {
     "label": "Gouvernement du Bénin, 9 nov. 2026",
@@ -642,11 +654,11 @@
   "start": "2027-01-02",
   "end": "2027-01-09",
   "city": "Ouidah",
-  "place": "Ouidah",
+  "place": "Ouidah (village des Vodun Days, place Maro, esplanade du Fort français, forêt sacrée de Kpassè, plage de la Porte du Non-Retour)",
   "price": "Non communiqué",
   "free": false,
   "tbc": false,
-  "description": "La grande célébration des cultures et spiritualités vodun passe de trois à sept jours : cérémonies, processions et danses traditionnelles à Ouidah. Les jeudi 7 et vendredi 8 janvier 2027 sont chômés et payés.",
+  "description": "La grande célébration des cultures et spiritualités vodun s'étend sur huit jours à Ouidah : cérémonies, consultation du Fâ, sorties de Zangbéto et d'Egungun, danses et processions, expositions et stands d'artisanat. Concerts et spectacles en plein air sont prévus sur la plage près de la Porte du Non-Retour, avec des artistes béninois et internationaux encore à annoncer. Temps forts les jeudi 7, vendredi 8 et samedi 9 janvier 2027 (7 et 8 chômés et payés).",
   "link": null,
   "sources": [
    {
@@ -656,6 +668,156 @@
    {
     "label": "Banouto, 4 août 2026 – dates officielles",
     "url": "https://www.banouto.bj/culture/article/20260804-vodun-days-2027-au-benin-le-festival-prevu-du-2-au-9-janvier-a-ouidah"
+   },
+   {
+    "label": "Afrik.com, 27 nov. 2026 – programme",
+    "url": "https://www.afrik.com/vodun-days-2027-au-benin-8-jours-de-festivites-a-ouidah-et-des-vols-speciaux-prevus-depuis-paris"
+   }
+  ]
+ },
+ {
+  "id": "cine-club-samba-traore-2026",
+  "title": "Ciné-club : Samba Traoré",
+  "category": "culture",
+  "start": "2026-12-01",
+  "end": "2026-12-01",
+  "time": "19:00",
+  "city": "Cotonou",
+  "place": "Auditorium de l'Institut français du Bénin, Cotonou",
+  "price": "Gratuit",
+  "free": true,
+  "tbc": false,
+  "description": "Projection du classique burkinabè d'Idrissa Ouedraogo (1992, 1 h 20) : un homme revient au village avec une mallette d'argent volé et tente de refaire sa vie. La séance se prolonge par un échange avec un invité surprise. Entrée libre.",
+  "link": null,
+  "sources": [
+   {
+    "label": "Institut français du Bénin – agenda, déc. 2026",
+    "url": "https://if-benin.com/agenda-culturel/cine-club-samba-traore/"
+   }
+  ]
+ },
+ {
+  "id": "canape-litteraire-couao-zotti-2026",
+  "title": "Canapé littéraire – Florent Couao-Zotti, « Et les libellules pleurent aussi la nuit »",
+  "category": "culture",
+  "start": "2026-12-02",
+  "end": "2026-12-02",
+  "time": "18:30",
+  "city": "Cotonou",
+  "place": "Auditorium de l'Institut français du Bénin, Cotonou",
+  "price": "Gratuit",
+  "free": true,
+  "tbc": false,
+  "description": "Rencontre avec l'écrivain béninois Florent Couao-Zotti autour de son dernier livre, un récit où se mêlent burlesque, grotesque et humour noir pour raconter les sociétés africaines. Entrée libre.",
+  "link": null,
+  "sources": [
+   {
+    "label": "Institut français du Bénin – agenda, déc. 2026",
+    "url": "https://if-benin.com/agenda-culturel/canape-litteraire-florent-coua-zotti-et-les-libellules-pleurent-aussi-la-nuit/"
+   }
+  ]
+ },
+ {
+  "id": "marche-de-noel-createurs-if-2026",
+  "title": "Figures du Style : Marché de Noël des créateurs",
+  "category": "salon",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "time": "10:00",
+  "city": "Cotonou",
+  "place": "Paillote de l'Institut français du Bénin, Cotonou",
+  "price": "Gratuit",
+  "free": true,
+  "tbc": false,
+  "description": "Une journée de marché de Noël avec les stands de 18 créateurs et créatrices de mode et d'objets (Rosy Sed, Leila K, Nixo Design, Lesly Fashion, Tiana Collection de Luxe…). L'occasion de trouver des cadeaux faits au Bénin. Entrée libre.",
+  "link": null,
+  "sources": [
+   {
+    "label": "Institut français du Bénin – agenda, déc. 2026",
+    "url": "https://if-benin.com/agenda-culturel/figures-du-style-marche-de-noel-des-createurs/"
+   }
+  ]
+ },
+ {
+  "id": "diasporama-ysee-2026",
+  "title": "Diasporama – Ysee",
+  "category": "concert",
+  "start": "2026-12-09",
+  "end": "2026-12-11",
+  "time": "19:00",
+  "city": "Cotonou",
+  "place": "Institut français du Bénin (auditorium et Paillote), Cotonou",
+  "price": "Projection et showcase gratuits · concert du 10 déc. : 2 000 FCFA (1 000 FCFA adhérents)",
+  "free": false,
+  "tbc": false,
+  "description": "Trois soirées avec Ysee (Audrey Gbaguidi), chanteuse et actrice franco-béninoise, dans la série Diasporama consacrée aux talents de la diaspora. Mercredi 9 à 19 h : projection « Dans le rétro d'Ysee » (gratuit). Jeudi 10 à 19 h : concert « Hommage à Bella Bellow » à la Paillote (payant). Vendredi 11 à 20 h 30 : showcase « Ysee et ses invités » (gratuit).",
+  "link": null,
+  "sources": [
+   {
+    "label": "Institut français du Bénin – agenda, déc. 2026",
+    "url": "https://if-benin.com/agenda-culturel/diasporama-ysee/"
+   }
+  ]
+ },
+ {
+  "id": "cine-benin-dado-art-ou-la-rue-2026",
+  "title": "Ciné-Bénin : Dado & L'Art ou la rue",
+  "category": "culture",
+  "start": "2026-12-15",
+  "end": "2026-12-15",
+  "time": "19:00",
+  "city": "Cotonou",
+  "place": "Auditorium de l'Institut français du Bénin, Cotonou",
+  "price": "Gratuit",
+  "free": true,
+  "tbc": false,
+  "description": "Soirée de cinéma béninois : « Dado » suit une vendeuse du marché d'Adjaha dont la famille bascule quand la bourse de son fils est retirée ; « L'Art ou la rue » raconte comment un jeune chef de bande doué pour le dessin découvre le graffiti. Entrée libre.",
+  "link": null,
+  "sources": [
+   {
+    "label": "Institut français du Bénin – agenda, déc. 2026",
+    "url": "https://if-benin.com/agenda-culturel/cine-benin-dado-lart-ou-la-rue/"
+   }
+  ]
+ },
+ {
+  "id": "exposition-wun-yin-wan-nu-we-2026",
+  "title": "Exposition « Wŭn yìn wàn nŭ wɛ̀ »",
+  "category": "culture",
+  "start": "2026-12-16",
+  "end": "2027-01-23",
+  "time": "18:30",
+  "city": "Cotonou",
+  "place": "Salle d'exposition de l'Institut français du Bénin, Cotonou",
+  "price": "Gratuit",
+  "free": true,
+  "tbc": false,
+  "description": "Une exposition sur la manière de dire l'amour dans la culture fon, autour de l'expression « Wŭn yìn wàn nŭ wɛ̀ » (à peu près « j'aime ton odeur, ton essence »). Vernissage le mercredi 16 décembre à 18 h 30, puis visite libre jusqu'au 23 janvier 2027.",
+  "link": null,
+  "sources": [
+   {
+    "label": "Institut français du Bénin – agenda, déc. 2026",
+    "url": "https://if-benin.com/agenda-culturel/exposition-wun-yin-wan-nu-w%c9%9b/"
+   }
+  ]
+ },
+ {
+  "id": "feridama-2026",
+  "title": "FeRiDaMa 2026 – Festival des rituels et des danses masquées",
+  "category": "festival",
+  "start": "2026-12-18",
+  "end": "2026-12-20",
+  "city": "Cotonou",
+  "place": "Quartier Agla, Cotonou – lieu précis à préciser",
+  "price": "Non communiqué",
+  "free": false,
+  "tbc": false,
+  "description": "17e édition du festival des masques porté par Marcel Zounon et la troupe Towara, dans le quartier d'Agla. Au programme annoncé : projection d'un documentaire suivie d'un échange avec le public et sortie de Zangbéto. Le programme détaillé doit être dévoilé en conférence de presse.",
+  "link": null,
+  "sources": [
+   {
+    "label": "Benin Web TV, 28 nov. 2026",
+    "url": "https://beninwebtv.bj/cotonou-le-festival-des-danses-masquees-revient-a-agla-du-18-au-20-decembre/"
    }
   ]
  }
